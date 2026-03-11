@@ -1,0 +1,118 @@
+*{box-sizing: border-box;
+    margin: 10px;
+}
+body{
+    background-color: rgb(115, 125, 129);
+}
+table{
+width:98%;
+height: 100vh;
+}
+
+td{
+    height: 1vh;
+    font-size: 14px;
+}
+ #seis{
+    transition: none;
+    transform: scale(1);
+    color: black;
+ }
+
+.border{
+    width: 5%;
+    height: 8vh;
+    transition: 0.3s;
+    
+}
+.colunas{
+    text-align: center;
+}
+
+.Titulo{
+text-align: center;
+font-size: 50px;
+color: white;
+}
+br{
+    text-align: center;
+}
+
+.border:hover{
+    transform: scale(1.2);
+    color: rgb(255, 255, 255);
+}
+
+.nao_metais{
+    background-color: rgb(224, 247, 172);
+}
+.nao_metais:hover{
+    background-color: rgb(150, 177, 93);
+}
+.gases_nobres{
+    background-color: rgb(150, 177, 255);
+}
+.gases_nobres:hover{
+    background-color: rgb(84, 107, 177);
+}
+.metais_alcalinos{
+    background-color: rgb(255, 146, 102);
+}
+.metais_alcalinos:hover{
+    background-color: rgb(190, 104, 78);
+}
+.metais_alcalinos_terrosos{
+    background-color: rgb(243, 223, 135);
+}
+.metais_alcalinos_terrosos:hover{
+    background-color: rgb(175, 151, 46);
+}
+.halogenios{
+    background-color: rgb(159, 218, 245);
+}
+.halogenios:hover{
+    background-color: rgb(75, 143, 143);
+}
+.metais_de_transicao{
+    background-color: rgb(250, 142, 130);
+}
+.metais_de_transicao:hover{
+    background-color: rgb(196, 88, 75);
+}
+.lantanideos{
+    background-color: rgb(152, 253, 228);
+}
+.lantanideos:hover{
+    background-color: rgb(91, 180, 165);
+}
+.actinideos{
+    background-color: rgb(247, 167, 247);
+}
+.actinideos:hover{
+    background-color: rgb(172, 93, 172);
+}
+.outros_metais{
+    background-color: rgb(171, 197, 197);
+}
+.outros_metais:hover{
+    background-color: rgb(119, 145, 145);
+}
+.Semimetais{
+    background-color: rgb(148, 243, 156);
+}
+.Semimetais:hover{
+    background-color: rgb(108, 182, 114);
+}
+.titulo_baixo{
+    text-align: center;
+    font-size: 25px;
+    color: white;
+}
+
+.legenda{
+    color:rgb(0, 0, 0);
+    font-size: 15px;
+    transition: none;
+}
+.legenda:hover{
+    color: white;}
